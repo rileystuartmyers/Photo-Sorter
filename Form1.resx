@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAAAAAAAAAAAAAAAAAAAAA
+        AAD29PMA9vTzCfb082T29PPN9vTz+Pb08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP49vTzzfb0
+        82T29PMJ9vTzAPb08wn29POD9vTz9fb08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz9fb084T29PMJ9vTzZfb08/T29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz9Pb082T29PPM9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTzzPb08/f29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP39vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9/X0//b08//39vb/9/b2//b19f/29fX/9vX1//b19f/29fX/9vX1//b19f/29fX/9vX1//b1
+        9f/29fX/9vX1//b19f/29fX/9vX1//b19f/29fX/9vb2//b19P/29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//59/f/+vr6//vg0P/4wqD/98Gf//fBn//3wZ//98Gf//fBn//3wZ//98Gf//fB
+        n//3wZ//98Gf//fBn//3wZ//98Gf//fBn//3wZ//98Gf//fBn//3yq7/9uvk//b19P/29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//f19P/86t7/+72X//iOTP/4jEn/+IxJ//iMSf/4jEn/+IxJ//iM
+        Sf/4jEn/+IxJ//iMSf/4jEn/+IxJ//iMSf/4jEn/+IxJ//iMSf/4jEn/+IxJ//iMSv/3s4n/9vHu//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29fT/+e7o//mkcP/6r4D/+Zti//iMSv/4jUv/+I1L//iN
+        S//4jUv/+I1L//iNS//4jUv/+I1L//iNS//4jUv/+I1L//iNS//4jUv/+I1L//iNS//4jUv/+IxJ//ia
+        YP/26eD/9vX0//b08//29PP/9vTz//b08//29PP/9vTz//b19P/259//+Jle//iMSv/4jkz/+I1L//iN
+        S//4jUv/+I1L//iNS//4jUv/+Y1L//mNSv/5jUr/+Y1L//iNS//4jUv/+I1L//iNS//4jUv/+I1L//iN
+        S//4jEr/+Jlf//bo3//29fT/9vTz//b08//29PP/9vTz//b08//29PP/9vX0//bo3//4mV//+IxK//iN
+        S//4jUv/+I1L//iNS//4jUv/+I1L//eMSv/phEb/34ZQ/9+GUP/phEb/94xK//iNS//4jUv/+I1L//iN
+        S//4jUv/+I1L//iMSv/4mV//9ujf//b19P/29PP/9vTz//b08//29PP/9vTz//b08//29fT/9ujf//iZ
+        X//4jEr/+I1L//iNS//4jUv/+I1L//iNS//3jEr/34VO/+G5of/y5d3/8uXd/+G5of/fhU7/94xK//iN
+        S//4jUv/+I1L//iNS//4jUv/+IxK//iZX//26N//9vX0//b08//29PP/9vTz//b08//29PP/9vTz//b1
+        9P/26N//+Jlf//iMSv/4jUv/+I1L//iNS//4jUv/+Y1L/+mERv/huaH//v///////////////v///+G5
+        of/phEb/+Y1L//iNS//4jUv/+I1L//iNS//4jEr/+Jlf//bo3//29fT/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vX0//bo3//4mV//+IxK//iNS//4jUv/+I1L//iNS//5jUr/34ZQ//Hk3P//////////////
+        ////////8eTc/9+GUP/5jUr/+I1L//iNS//4jUv/+I1L//iMSv/4mV//9ujf//b19P/29PP/9vTz//b0
+        8//29PP/9vTz//b08//29fT/9ujf//iZX//4jEr/+I1L//iNS//4jUv/+I1L//mNSv/fhlD/8eTc////
+        ///////////////////x5Nz/34ZQ//mNSv/4jUv/+I1L//iNS//4jUv/+IxK//iZX//26N//9vX0//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b19P/26N//+Jlf//iMSv/4jUv/+I1L//iNS//4jUv/+Y1L/+mE
+        Rv/huaL//v///////////////v///+G5of/phEb/+Y1L//iNS//4jUv/+I1L//iNS//4jEr/+Jlf//bo
+        3//29fT/9vTz//b08//29PP/9vTz//b08//29PP/9vX0//bo3//4mV//+IxK//iNS//4jUv/+I1L//iN
+        S//4jUv/94xK/96FTv/TpIj/1q2W/9atlv/TpIj/3oVO//eMSv/4jUv/+I1L//iNS//4jUv/+I1L//iM
+        Sv/4mV//9ujf//b19P/29PP/9vTz//b08//29PP/9vTz//b08//29fT/9ujf//iZX//4jEr/+I1L//iN
+        S//4jUv/+I1L//iNS//4jUv/9IpI/9h2Ov/Tczj/03M4/9h2Ov/0ikj/+I1L//iNS//4jUv/+I1L//iN
+        S//4jkz/+IxK//iZXv/259//9vX0//b08//29PP/9vTz//b08//29PP/9vTz//b19P/26N//+Jlf//iM
+        Sv/4jUv/+I1L//iNS//4jUv/+I1L//iNS//4jUv/+Y5L//mOS//5jkv/+Y5L//iNS//4jUv/+I1L//iN
+        S//4jUv/+IxK//mbYv/6r4D/+aRw//nu6P/29fT/9vTz//b08//29PP/9vTz//b08//29PP/9vX0//bo
+        3//4mV//+IxK//iNS//4jUv/+I1L//iNS//4jUv/+I1L//iNS//4jUv/+IxK//iMSf/4jEn/+IxJ//iM
+        Sf/4jEn/+IxJ//iMSf/4jEn/+I5M//u9lv/86d7/9/X0//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29fT/9ujf//iZX//4jEr/+I1L//iNS//4jUv/+I1L//iNS//4jUv/+I1L//iMSf/4nGT/976c//fA
+        n//3wJ//98Cf//fAn//3wJ//98Cf//fAn//4waD/+uDQ//r6+v/59/f/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b19P/27Ob/+KBq//iLR//4jEr/+IxK//iMSv/4jEr/+IxK//iMSv/4i0n/+JVY//fX
+        w//29vb/9vX1//b19f/29fX/9vX1//b19f/29fX/9vX1//f29v/39vb/9vTz//f19P/29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//30bn/+KBq//iZX//4mV//+Jlf//iZX//4mV//+Jlf//ia
+        YP/3ya3/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//27Ob/9ujf//bo3//26N//9ujf//bo
+        3//26N//9ung//by8P/29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b19P/29fT/9vX0//b1
+        9P/29fT/9vX0//b19P/29fT/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP39vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz9/b088z29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PPM9vTzZfb0
+        8/T29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz9Pb0
+        82T29PMJ9vTzg/b08/X29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8/X29POE9vTzCfb08wD29PMJ9vTzZPb088729PP49vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b08//29PP/9vTz//b0
+        8/j29PPO9vTzZfb08wn29PMAgAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAE=
+</value>
+  </data>
+</root>
