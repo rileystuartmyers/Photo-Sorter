@@ -55,6 +55,7 @@ namespace Photo_Sorter
             listView1.Columns[2].Width = 0;
             listView1.Columns[1].Width = (int)(listView1Width * (1.0 - percentage));
             listView1.Columns[0].Width = (int)(listView1Width * percentage);
+            listView1.Columns[1].Width = (int)(listView1Width * (1 - percentage));
 
             return;
 

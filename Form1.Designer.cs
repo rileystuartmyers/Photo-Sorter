@@ -118,6 +118,7 @@
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 1;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 67F));
             this.tableLayoutPanel1.Size = new System.Drawing.Size(800, 450);
             this.tableLayoutPanel1.TabIndex = 8;
             this.tableLayoutPanel1.Paint += new System.Windows.Forms.PaintEventHandler(this.tableLayoutPanel1_Paint);
@@ -372,6 +373,7 @@
         }
 
         #endregion
+        private System.Windows.Forms.Button chooseFileDirectoryButton;
         private System.Windows.Forms.ListView listView1;
         private System.Windows.Forms.ColumnHeader folderNameCol;
         private System.Windows.Forms.ColumnHeader folderSizeCol;
@@ -393,6 +395,7 @@
         private System.Windows.Forms.Button refreshFilesButton;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel3;
         private System.Windows.Forms.Button chooseFileDestinationButton;
+        private System.Windows.Forms.Label chosenFileDirectoryString;
         private System.Windows.Forms.Label chosenFileDestinationString;
         private System.Windows.Forms.Button refreshFoldersButton;
         private System.Windows.Forms.Label fileTransferLogStatus;
