@@ -391,11 +391,9 @@
         private System.Windows.Forms.Button previousFileButton;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel4;
         private System.Windows.Forms.Label chosenFileDirectoryString;
-        private System.Windows.Forms.Button chooseFileDirectoryButton;
         private System.Windows.Forms.Button refreshFilesButton;
         private System.Windows.Forms.TableLayoutPanel tableLayoutPanel3;
         private System.Windows.Forms.Button chooseFileDestinationButton;
-        private System.Windows.Forms.Label chosenFileDirectoryString;
         private System.Windows.Forms.Label chosenFileDestinationString;
         private System.Windows.Forms.Button refreshFoldersButton;
         private System.Windows.Forms.Label fileTransferLogStatus;
